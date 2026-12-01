@@ -19,7 +19,7 @@ This work provides a practical study of the application of OpenMP in computer gr
 
 ## Technologies
 
-- C/C++
+- C++
 - OpenMP
 - GCC / Clang
 
