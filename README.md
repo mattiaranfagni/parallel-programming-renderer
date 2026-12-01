@@ -22,16 +22,7 @@ This work provides a practical study of the application of OpenMP in computer gr
 - C/C++
 - OpenMP
 - GCC / Clang
-- Linux
 
-## Repository Structure
-
-```text
-.
-├── src/          # Source code
-├── data/         # Test scenes and assets
-├── results/      # Performance measurements and benchmarks
-└── README.md
 ```
 
 ## Author
